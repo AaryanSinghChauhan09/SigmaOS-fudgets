@@ -4,6 +4,9 @@ use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
 
+/// Fudgets cabal manifest + widget/layout model.
+pub mod fudgets;
+
 /// Locate a backend binary on PATH or in sbin dirs.
 pub fn find_backend(name: &str) -> Option<String> {
     let mut cands = vec![name.to_string()];
