@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fudgets-maintenance
-description: Maintain SigmaOS-fudgets (system): fudgets platform GUI toolkit component
+description: "Maintain SigmaOS-fudgets (system): fudgets platform GUI toolkit component"
 ---
 
 # SigmaOS-fudgets Maintenance & Parity Skill
