@@ -3,7 +3,7 @@ name = "SigmaOS-fudgets"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "fudgets platform GUI toolkit component"
+description = "fudgets multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
