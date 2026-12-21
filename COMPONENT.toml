@@ -7,7 +7,7 @@ description = "fudgets multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-fudgets"]
 depends_on = []
 
 [maturity]
