@@ -6,7 +6,7 @@ fudgets platform GUI toolkit component
 
 SigmaOS-fudgets is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-fudgets`
 
 **Depends on:** (none)
 
