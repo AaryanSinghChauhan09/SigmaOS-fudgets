@@ -1,6 +1,6 @@
 # SigmaOS-fudgets
 
-- **Description:** fudgets platform GUI toolkit component
+- **Description:** fudgets multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~395 non-empty LOC
 - **Tests:** `tests/` present
